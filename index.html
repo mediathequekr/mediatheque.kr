@@ -3,12 +3,244 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>mediatheque — 관리자</title>
-<!-- 검색엔진이 관리자 페이지를 색인하지 않도록 -->
-<meta name="robots" content="noindex">
+<title>mediatheque — 영화·미술·문화 비평 매거진</title>
+<meta name="description" content="영화, 미술, 문화에 관한 독립 비평 매거진">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="mediatheque — 영화·미술·문화 비평 매거진">
+<meta property="og:description" content="영화, 미술, 문화에 관한 독립 비평 매거진">
+<meta property="og:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80">
+<meta property="og:site_name" content="mediatheque">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="mediatheque — 영화·미술·문화 비평 매거진">
+<meta name="twitter:description" content="영화, 미술, 문화에 관한 독립 비평 매거진">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="mediatheque" href="feed.xml">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- Decap CMS (관리자 로그인·글쓰기·사진 업로드 인터페이스) -->
-<script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+<nav>
+  <a href="index.html" class="nav-logo">mediatheque</a>
+  <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">MENU ☰</button>
+  <div class="nav-overlay" id="navOverlay"></div>
+  <div class="nav-panel" id="navMenu">
+    <button class="nav-close" id="navClose" aria-label="메뉴 닫기">CLOSE ✕</button>
+    <ul class="nav-links">
+      <li><a href="film.html">영화</a></li>
+      <li><a href="art.html">미술</a></li>
+      <li><a href="culture.html">문화</a></li>
+      <li><a href="essay.html">에세이</a></li>
+      <li><a href="series.html">연재</a></li>
+      <li><a href="archive.html">아카이브</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+    </ul>
+  </div>
+</nav>
+<header class="masthead" style="padding: clamp(5.5rem,4rem + 6vw,8rem) var(--pad-edge) clamp(1.2rem,1rem + 1vw,2rem); border-bottom:1.5px solid var(--ink);">
+  <h1 style="font-family:'Anton',sans-serif; font-size:clamp(3rem,1rem + 14vw,16rem); line-height:0.82; letter-spacing:-0.03em; text-transform:lowercase;">mediatheque</h1>
+  <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-top:clamp(1rem,0.8rem + 1vw,1.6rem); flex-wrap:wrap; gap:1rem;">
+    <p style="font-family:'Space Mono',monospace; font-size:var(--fs-caption); letter-spacing:0.02em; line-height:1.7; max-width:38ch;">영화 보다 · 미술 보다 · 문화 읽다 · 에세이 쓰다. 이미지와 언어 사이의 간극에서 쓴다.</p>
+    <p style="font-family:'Space Mono',monospace; font-size:var(--fs-caption); letter-spacing:0.06em; text-transform:uppercase; text-align:right; color:var(--mute); line-height:1.7;">ISSUE 01<br>2025 — SEOUL / BERLIN</p>
+  </div>
+</header>
+
+<div class="section-tabs">
+  <a href="film.html" class="section-tab">영화 보다</a>
+  <a href="art.html" class="section-tab">미술 보다</a>
+  <a href="culture.html" class="section-tab">문화 읽다</a>
+  <a href="essay.html" class="section-tab">에세이 쓰다</a>
+  <a href="series.html" class="section-tab">연재</a>
+  <a href="archive.html" class="section-tab">아카이브</a>
+</div>
+
+<div class="home-split">
+  <div class="home-main">
+    <div class="page-header" style="border-top:none; border-bottom:1.5px solid var(--ink);">
+      <p class="ph-eyebrow">최신 비평 / 12편</p>
+      <h1>Latest</h1>
+    </div>
+    <section class="grid" style="border-top:none;">
+  <a href="articles/untranslatable.html" class="cell span-7 ratio-land">
+    <span class="cell-cat">에세이 쓰다 / 에디터 칼럼</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">번역되지 않는 것들, 그리고 떠나기 두 달 전의 마음</h3>
+    <p class="cell-excerpt">곧 낯선 언어의 도시로 떠난다. 번역될 수 없는 것들을 생각하며.</p>
+    <p class="cell-meta">준혁 — 2025.07.05</p>
+  </a>
+  <a href="articles/city-night.html" class="cell span-5 ratio-poster">
+    <span class="cell-cat">문화 읽다 / 도시</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">도시의 밤은 누구의 것인가, 야간 경제와 잃어버린 어둠</h3>
+    <p class="cell-excerpt">잠들지 않는 도시는 해방인가 착취인가. 밤의 풍경이 말해주는 것들.</p>
+    <p class="cell-meta">준혁 — 2025.07.04</p>
+  </a>
+  <a href="articles/agnes-martin.html" class="cell span-4 ratio-square">
+    <span class="cell-cat">미술 보다 / 작가론</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1543857778-c4a1a3e0b2eb?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">아그네스 마틴의 격자, 거의 아무것도 아닌 것의 충만함</h3>
+    <p class="cell-excerpt">마틴의 그림 앞에서 우리는 본다는 것이 곧 비우는 일임을 배운다.</p>
+    <p class="cell-meta">준혁 — 2025.07.03</p>
+  </a>
+  <a href="articles/denis-tactile.html" class="cell span-4 ratio-land">
+    <span class="cell-cat">영화 보다 / 작가론</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">클레르 드니의 촉각적 영화, 피부로 보는 카메라</h3>
+    <p class="cell-excerpt">클레르 드니는 시선이 아니라 살갗으로 영화를 찍는다. 그의 카메라는 본다기보다 만진다.</p>
+    <p class="cell-meta">준혁 — 2025.07.02</p>
+  </a>
+  <a href="articles/turrell-light.html" class="cell span-4 ratio-poster">
+    <span class="cell-cat">미술 보다 / 크리티크</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1531913764164-f85c52e6e654?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">그림자로 만들어진 공간 — 제임스 터렐의 빛의 현상학</h3>
+    <p class="cell-excerpt">터렐의 설치 작업 앞에서 관람자는 무언가를 '보는' 것이 아니라 '보는 행위 자체'를 경험하게 된다.</p>
+    <p class="cell-meta">준혁 — 2025.06.18</p>
+  </a>
+  <a href="articles/bresson-hands.html" class="cell span-6 ratio-land">
+    <span class="cell-cat">영화 보다 / 작가론</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">로베르 브레송의 손, 몸짓의 영화미학</h3>
+    <p class="cell-excerpt">브레송은 배우에게서 표정을 지우고 손을 남겼다. 그 결락의 공간에서 영화는 비로소 말하기 시작한다.</p>
+    <p class="cell-meta">준혁 — 2025.06.12</p>
+  </a>
+  <a href="articles/berlin-ruins.html" class="cell span-6 ratio-land">
+    <span class="cell-cat">문화 읽다 / 도시</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">베를린의 폐허 미학과 도시의 기억술</h3>
+    <p class="cell-excerpt">베를린은 상처를 지우지 않는 도시다. 무너진 것을 그대로 둠으로써, 도시는 기억하는 법을 가르친다.</p>
+    <p class="cell-meta">준혁 — 2025.06.05</p>
+  </a>
+    </section>
+  </div>
+
+  <aside class="home-side">
+    <div class="side-block">
+      <p class="side-head">NOW READING</p>
+    <a href="articles/untranslatable.html" class="now-item">
+      <span class="now-num">01</span>
+      <span class="now-body">
+        <span class="now-cat">에세이 / 에디터 칼럼</span>
+        <span class="now-title">번역되지 않는 것들, 그리고 떠나기 두 달 전의 마음</span>
+      </span>
+    </a>
+    <a href="articles/denis-tactile.html" class="now-item">
+      <span class="now-num">02</span>
+      <span class="now-body">
+        <span class="now-cat">영화 / 작가론</span>
+        <span class="now-title">클레르 드니의 촉각적 영화, 피부로 보는 카메라</span>
+      </span>
+    </a>
+    <a href="articles/turrell-light.html" class="now-item">
+      <span class="now-num">03</span>
+      <span class="now-body">
+        <span class="now-cat">미술 / 크리티크</span>
+        <span class="now-title">그림자로 만들어진 공간 — 제임스 터렐의 빛의 현상학</span>
+      </span>
+    </a>
+    <a href="articles/bresson-hands.html" class="now-item">
+      <span class="now-num">04</span>
+      <span class="now-body">
+        <span class="now-cat">영화 / 작가론</span>
+        <span class="now-title">로베르 브레송의 손, 몸짓의 영화미학</span>
+      </span>
+    </a>
+    <a href="articles/berlin-ruins.html" class="now-item">
+      <span class="now-num">05</span>
+      <span class="now-body">
+        <span class="now-cat">문화 / 도시</span>
+        <span class="now-title">베를린의 폐허 미학과 도시의 기억술</span>
+      </span>
+    </a>
+    </div>
+    <div class="side-block">
+      <p class="side-head">연재 SERIES</p>
+    <a href="series.html" class="now-item">
+      <span class="now-num">→</span>
+      <span class="now-body">
+        <span class="now-cat">예정</span>
+        <span class="now-title">베를린, 6개월</span>
+      </span>
+    </a>
+    <a href="series.html" class="now-item">
+      <span class="now-num">→</span>
+      <span class="now-body">
+        <span class="now-cat">연재 중</span>
+        <span class="now-title">한국 독립영화 편지</span>
+      </span>
+    </a>
+    </div>
+    <div class="side-block">
+      <p class="side-head">ABOUT</p>
+      <p style="font-size:0.88rem; line-height:1.65; color:var(--mute);">영화·미술·문화를 가로지르는 독립 비평 매거진. 빠른 소비가 아니라 오래 머무는 글을 씁니다.</p>
+      <a href="about.html" style="display:inline-block; margin-top:1rem; font-family:'Space Mono',monospace; font-size:var(--fs-caption); text-transform:uppercase; letter-spacing:0.06em; color:var(--red); text-decoration:none; border-bottom:1.5px solid var(--red); padding-bottom:2px;">매거진 소개 →</a>
+    </div>
+  </aside>
+</div>
+
+<section class="display-band">
+  <p class="kicker">에세이 — 에디터 칼럼</p>
+  <p class="display-text">나는 왜 계속<br><span class="out">영화관에</span> 가는가</p>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-logo-col">
+      <p class="footer-logo">mediatheque</p>
+      <p class="footer-tag">영화 · 미술 · 문화에 관한 독립 비평 매거진. 서울에서 시작해 베를린으로.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="film.html">영화 보다</a></li>
+        <li><a href="art.html">미술 보다</a></li>
+        <li><a href="culture.html">문화 읽다</a></li>
+        <li><a href="essay.html">에세이 쓰다</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="series.html">연재</a></li>
+        <li><a href="archive.html">아카이브</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 mediatheque</span>
+    <span>독립 비평 매거진 / SEOUL — BERLIN</span>
+  </div>
+</footer>
+<script src="menu.js"></script>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>
+  if (window.netlifyIdentity) {
+    window.netlifyIdentity.on("init", function (user) {
+      if (!user) {
+        window.netlifyIdentity.on("login", function () {
+          document.location.href = "admin/";
+        });
+      }
+    });
+  }
+</script>
 </body>
 </html>

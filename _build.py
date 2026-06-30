@@ -103,6 +103,18 @@ def footer(prefix):
   </div>
 </footer>
 <script src="{prefix}menu.js"></script>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>
+  if (window.netlifyIdentity) {{
+    window.netlifyIdentity.on("init", function (user) {{
+      if (!user) {{
+        window.netlifyIdentity.on("login", function () {{
+          document.location.href = "{prefix}admin/";
+        }});
+      }}
+    }});
+  }}
+</script>
 </body>
 </html>"""
 
@@ -471,7 +483,7 @@ def build_about():
 # ─────────────────────────────────────────────
 # 운영 안정성 파일들 (favicon, 404, robots, sitemap, RSS)
 # ─────────────────────────────────────────────
-SITE_URL = "https://mediathequekr.netlify.app/"  # 배포 후 실제 주소로 바꾸세요
+SITE_URL = "https://mediatheque.netlify.app"  # 배포 후 실제 주소로 바꾸세요
 
 def build_favicon():
     # 흑백 미학에 맞는 'm' 모노그램 SVG 파비콘
