@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>mediatheque</title>
+    <link>https://mediatheque.netlify.app</link>
+    <description>영화·미술·문화에 관한 독립 비평 매거진</description>
+    <language>ko</language>
+    <item>
+      <title>번역되지 않는 것들, 그리고 떠나기 두 달 전의 마음</title>
+      <link>https://mediatheque.netlify.app/articles/untranslatable.html</link>
+      <guid>https://mediatheque.netlify.app/articles/untranslatable.html</guid>
+      <description>곧 낯선 언어의 도시로 떠난다. 번역될 수 없는 것들을 생각하며.</description>
+      <category>에세이</category>
+    </item>
+    <item>
+      <title>도시의 밤은 누구의 것인가, 야간 경제와 잃어버린 어둠</title>
+      <link>https://mediatheque.netlify.app/articles/city-night.html</link>
+      <guid>https://mediatheque.netlify.app/articles/city-night.html</guid>
+      <description>잠들지 않는 도시는 해방인가 착취인가. 밤의 풍경이 말해주는 것들.</description>
+      <category>문화</category>
+    </item>
+    <item>
+      <title>아그네스 마틴의 격자, 거의 아무것도 아닌 것의 충만함</title>
+      <link>https://mediatheque.netlify.app/articles/agnes-martin.html</link>
+      <guid>https://mediatheque.netlify.app/articles/agnes-martin.html</guid>
+      <description>마틴의 그림 앞에서 우리는 본다는 것이 곧 비우는 일임을 배운다.</description>
+      <category>미술</category>
+    </item>
+    <item>
+      <title>클레르 드니의 촉각적 영화, 피부로 보는 카메라</title>
+      <link>https://mediatheque.netlify.app/articles/denis-tactile.html</link>
+      <guid>https://mediatheque.netlify.app/articles/denis-tactile.html</guid>
+      <description>클레르 드니는 시선이 아니라 살갗으로 영화를 찍는다. 그의 카메라는 본다기보다 만진다.</description>
+      <category>영화</category>
+    </item>
+    <item>
+      <title>그림자로 만들어진 공간 — 제임스 터렐의 빛의 현상학</title>
+      <link>https://mediatheque.netlify.app/articles/turrell-light.html</link>
+      <guid>https://mediatheque.netlify.app/articles/turrell-light.html</guid>
+      <description>터렐의 설치 작업 앞에서 관람자는 무언가를 '보는' 것이 아니라 '보는 행위 자체'를 경험하게 된다.</description>
+      <category>미술</category>
+    </item>
+    <item>
+      <title>로베르 브레송의 손, 몸짓의 영화미학</title>
+      <link>https://mediatheque.netlify.app/articles/bresson-hands.html</link>
+      <guid>https://mediatheque.netlify.app/articles/bresson-hands.html</guid>
+      <description>브레송은 배우에게서 표정을 지우고 손을 남겼다. 그 결락의 공간에서 영화는 비로소 말하기 시작한다.</description>
+      <category>영화</category>
+    </item>
+    <item>
+      <title>베를린의 폐허 미학과 도시의 기억술</title>
+      <link>https://mediatheque.netlify.app/articles/berlin-ruins.html</link>
+      <guid>https://mediatheque.netlify.app/articles/berlin-ruins.html</guid>
+      <description>베를린은 상처를 지우지 않는 도시다. 무너진 것을 그대로 둠으로써, 도시는 기억하는 법을 가르친다.</description>
+      <category>문화</category>
+    </item>
+    <item>
+      <title>타르코프스키의 시간 — 흐르거나, 멈추거나</title>
+      <link>https://mediatheque.netlify.app/articles/tarkovsky-time.html</link>
+      <guid>https://mediatheque.netlify.app/articles/tarkovsky-time.html</guid>
+      <description>타르코프스키에게 영화란 '시간을 조각하는 일'이었다. 그의 긴 호흡은 지루함이 아니라 시간 그 자체의 경험이다.</description>
+      <category>영화</category>
+    </item>
+    <item>
+      <title>좋아하는 것을 직업으로 삼는다는 것의 공포와 필요성</title>
+      <link>https://mediatheque.netlify.app/articles/career-fear.html</link>
+      <guid>https://mediatheque.netlify.app/articles/career-fear.html</guid>
+      <description>좋아하는 일을 업으로 삼으면 그 일을 미워하게 된다는 경고. 그럼에도 우리는 왜 그 길을 택하는가.</description>
+      <category>에세이</category>
+    </item>
+    <item>
+      <title>사진은 왜 항상 과거의 것인가</title>
+      <link>https://mediatheque.netlify.app/articles/photography-past.html</link>
+      <guid>https://mediatheque.netlify.app/articles/photography-past.html</guid>
+      <description>셔터가 닫히는 순간 현재는 과거가 된다. 사진은 본질적으로 죽음과 부재의 매체다.</description>
+      <category>미술</category>
+    </item>
+    <item>
+      <title>홍상수 영화의 반복과 차이</title>
+      <link>https://mediatheque.netlify.app/articles/hongsangsoo-repetition.html</link>
+      <guid>https://mediatheque.netlify.app/articles/hongsangsoo-repetition.html</guid>
+      <description>같은 듯 다른 장면들이 포개질 때, 홍상수의 영화는 삶의 미세한 진실을 드러낸다.</description>
+      <category>영화</category>
+    </item>
+    <item>
+      <title>나는 왜 계속 영화관에 가는가</title>
+      <link>https://mediatheque.netlify.app/articles/cinema-why.html</link>
+      <guid>https://mediatheque.netlify.app/articles/cinema-why.html</guid>
+      <description>집에서 모든 걸 볼 수 있는 시대에도, 나는 어둠 속 낯선 이들 곁으로 향한다. 그 이유에 대하여.</description>
+      <category>에세이</category>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,21 @@
+# Netlify 빌드 설정
+# 관리자 화면에서 글을 올리면 이 설정에 따라 사이트가 자동으로 다시 만들어집니다.
+
+[build]
+  command = "python3 _build.py"
+  publish = "."
+
+[build.environment]
+  PYTHON_VERSION = "3.11"
+
+# /admin 으로 접속하면 관리자 페이지로
+[[redirects]]
+  from = "/admin"
+  to = "/admin/index.html"
+  status = 200
+
+# 잘못된 주소는 404 페이지로
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404

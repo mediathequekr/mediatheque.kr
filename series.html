@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>연재 — mediatheque</title>
+<meta name="description" content="mediatheque 연재 시리즈">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="연재 — mediatheque">
+<meta property="og:description" content="mediatheque 연재 시리즈">
+<meta property="og:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80">
+<meta property="og:site_name" content="mediatheque">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="연재 — mediatheque">
+<meta name="twitter:description" content="mediatheque 연재 시리즈">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="mediatheque" href="feed.xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">mediatheque</a>
+  <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">MENU ☰</button>
+  <div class="nav-overlay" id="navOverlay"></div>
+  <div class="nav-panel" id="navMenu">
+    <button class="nav-close" id="navClose" aria-label="메뉴 닫기">CLOSE ✕</button>
+    <ul class="nav-links">
+      <li><a href="film.html">영화</a></li>
+      <li><a href="art.html">미술</a></li>
+      <li><a href="culture.html">문화</a></li>
+      <li><a href="essay.html">에세이</a></li>
+      <li><a href="series.html" class="active">연재</a></li>
+      <li><a href="archive.html">아카이브</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+    </ul>
+  </div>
+</nav>
+<p class="breadcrumb"><a href="index.html">mediatheque</a><span class="sep">/</span>연재</p>
+
+<header class="page-header">
+  <p class="ph-eyebrow">SERIES · 2개 연재</p>
+  <h1>연재</h1>
+  <p class="ph-desc">하나의 주제를 길게 따라가는 글들. 단발 비평이 담지 못하는 흐름과 깊이를 시리즈로 엮는다.</p>
+</header>
+
+<section class="series-section">
+  <div class="series-grid">
+  <a href="archive.html" class="series-card">
+    <div class="series-card-bg"><img src="https://images.unsplash.com/photo-1560969184-10fe8719e047?w=1200&q=80" alt="" loading="lazy"></div>
+    <span class="series-status">예정 · 2편</span>
+    <h2 class="series-title">베를린, 6개월</h2>
+    <p class="series-subtitle">교환학생 에디터가 전하는 베를린의 영화·미술 현장</p>
+  </a>
+  <a href="archive.html" class="series-card">
+    <div class="series-card-bg"><img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=1200&q=80" alt="" loading="lazy"></div>
+    <span class="series-status">연재 중 · 1편</span>
+    <h2 class="series-title">한국 독립영화 편지</h2>
+    <p class="series-subtitle">동시대 한국 독립영화에 부치는 비평적 서신</p>
+  </a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-logo-col">
+      <p class="footer-logo">mediatheque</p>
+      <p class="footer-tag">영화 · 미술 · 문화에 관한 독립 비평 매거진. 서울에서 시작해 베를린으로.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="film.html">영화 보다</a></li>
+        <li><a href="art.html">미술 보다</a></li>
+        <li><a href="culture.html">문화 읽다</a></li>
+        <li><a href="essay.html">에세이 쓰다</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="series.html">연재</a></li>
+        <li><a href="archive.html">아카이브</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 mediatheque</span>
+    <span>독립 비평 매거진 / SEOUL — BERLIN</span>
+  </div>
+</footer>
+<script src="menu.js"></script>
+</body>
+</html>

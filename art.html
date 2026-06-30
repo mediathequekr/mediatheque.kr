@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>미술 보다 — mediatheque</title>
+<meta name="description" content="현대미술과 시각예술에 관한 비평. 보는 행위 자체를 사유한다.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="미술 보다 — mediatheque">
+<meta property="og:description" content="현대미술과 시각예술에 관한 비평. 보는 행위 자체를 사유한다.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80">
+<meta property="og:site_name" content="mediatheque">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="미술 보다 — mediatheque">
+<meta name="twitter:description" content="현대미술과 시각예술에 관한 비평. 보는 행위 자체를 사유한다.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="mediatheque" href="feed.xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">mediatheque</a>
+  <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">MENU ☰</button>
+  <div class="nav-overlay" id="navOverlay"></div>
+  <div class="nav-panel" id="navMenu">
+    <button class="nav-close" id="navClose" aria-label="메뉴 닫기">CLOSE ✕</button>
+    <ul class="nav-links">
+      <li><a href="film.html">영화</a></li>
+      <li><a href="art.html" class="active">미술</a></li>
+      <li><a href="culture.html">문화</a></li>
+      <li><a href="essay.html">에세이</a></li>
+      <li><a href="series.html">연재</a></li>
+      <li><a href="archive.html">아카이브</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+    </ul>
+  </div>
+</nav>
+<p class="breadcrumb"><a href="index.html">mediatheque</a><span class="sep">/</span>미술 보다</p>
+
+<header class="page-header">
+  <p class="ph-eyebrow">ART · 3편</p>
+  <h1>미술 <span style="color:var(--red);">보다</span></h1>
+  <p class="ph-desc">현대미술과 시각예술에 관한 비평. 보는 행위 자체를 사유한다.</p>
+</header>
+
+<div class="section-tabs">
+  <button class="section-tab active" data-sec="all">전체</button>
+  <button class="section-tab" data-sec="크리티크">크리티크</button>
+  <button class="section-tab" data-sec="작가론">작가론</button>
+  <button class="section-tab" data-sec="전시">전시</button>
+</div>
+
+<section class="grid" id="catGrid">
+  <a href="articles/agnes-martin.html" data-sec="작가론" class="cell span-6 ratio-land">
+    <span class="cell-cat">미술 보다 / 작가론</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1543857778-c4a1a3e0b2eb?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">아그네스 마틴의 격자, 거의 아무것도 아닌 것의 충만함</h3>
+    <p class="cell-excerpt">마틴의 그림 앞에서 우리는 본다는 것이 곧 비우는 일임을 배운다.</p>
+    <p class="cell-meta">준혁 — 2025.07.03</p>
+  </a>
+  <a href="articles/turrell-light.html" data-sec="크리티크" class="cell span-6 ratio-land">
+    <span class="cell-cat">미술 보다 / 크리티크</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1531913764164-f85c52e6e654?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">그림자로 만들어진 공간 — 제임스 터렐의 빛의 현상학</h3>
+    <p class="cell-excerpt">터렐의 설치 작업 앞에서 관람자는 무언가를 '보는' 것이 아니라 '보는 행위 자체'를 경험하게 된다.</p>
+    <p class="cell-meta">준혁 — 2025.06.18</p>
+  </a>
+  <a href="articles/photography-past.html" data-sec="크리티크" class="cell span-4 ratio-poster">
+    <span class="cell-cat">미술 보다 / 크리티크</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">사진은 왜 항상 과거의 것인가</h3>
+    <p class="cell-excerpt">셔터가 닫히는 순간 현재는 과거가 된다. 사진은 본질적으로 죽음과 부재의 매체다.</p>
+    <p class="cell-meta">준혁 — 2025.05.15</p>
+  </a>
+</section>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('.section-tab[data-sec]');
+  var cells = document.querySelectorAll('#catGrid .cell[data-sec]');
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      tabs.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      var sec = t.getAttribute('data-sec');
+      cells.forEach(function(c){
+        c.style.display = (sec==='all' || c.getAttribute('data-sec')===sec) ? '' : 'none';
+      });
+    });
+  });
+})();
+</script>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-logo-col">
+      <p class="footer-logo">mediatheque</p>
+      <p class="footer-tag">영화 · 미술 · 문화에 관한 독립 비평 매거진. 서울에서 시작해 베를린으로.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="film.html">영화 보다</a></li>
+        <li><a href="art.html">미술 보다</a></li>
+        <li><a href="culture.html">문화 읽다</a></li>
+        <li><a href="essay.html">에세이 쓰다</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="series.html">연재</a></li>
+        <li><a href="archive.html">아카이브</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 mediatheque</span>
+    <span>독립 비평 매거진 / SEOUL — BERLIN</span>
+  </div>
+</footer>
+<script src="menu.js"></script>
+</body>
+</html>

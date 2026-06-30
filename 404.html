@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>페이지를 찾을 수 없습니다 — mediatheque</title>
+<meta name="description" content="요청하신 페이지가 존재하지 않습니다">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="페이지를 찾을 수 없습니다 — mediatheque">
+<meta property="og:description" content="요청하신 페이지가 존재하지 않습니다">
+<meta property="og:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80">
+<meta property="og:site_name" content="mediatheque">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="페이지를 찾을 수 없습니다 — mediatheque">
+<meta name="twitter:description" content="요청하신 페이지가 존재하지 않습니다">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="mediatheque" href="feed.xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">mediatheque</a>
+  <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">MENU ☰</button>
+  <div class="nav-overlay" id="navOverlay"></div>
+  <div class="nav-panel" id="navMenu">
+    <button class="nav-close" id="navClose" aria-label="메뉴 닫기">CLOSE ✕</button>
+    <ul class="nav-links">
+      <li><a href="film.html">영화</a></li>
+      <li><a href="art.html">미술</a></li>
+      <li><a href="culture.html">문화</a></li>
+      <li><a href="essay.html">에세이</a></li>
+      <li><a href="series.html">연재</a></li>
+      <li><a href="archive.html">아카이브</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+    </ul>
+  </div>
+</nav>
+<div style="min-height:60vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:8rem var(--pad-edge) 4rem;">
+  <p style="font-family:'Anton',sans-serif; font-size:clamp(5rem,20vw,14rem); line-height:0.85; letter-spacing:-0.03em;">404</p>
+  <p style="font-family:'Space Mono',monospace; font-size:var(--fs-caption); letter-spacing:0.1em; text-transform:uppercase; color:var(--red); margin:1.5rem 0;">PAGE NOT FOUND</p>
+  <p style="font-size:var(--fs-dek); max-width:40ch; line-height:1.6; color:var(--mute); margin-bottom:2.5rem;">찾으시는 페이지가 사라졌거나 주소가 바뀌었습니다. 길을 잃으셨다면 처음으로 돌아가세요.</p>
+  <a href="index.html" style="font-family:'Space Mono',monospace; font-size:var(--fs-caption); letter-spacing:0.06em; text-transform:uppercase; color:var(--ink); text-decoration:none; border:1.5px solid var(--ink); padding:0.8rem 1.5rem; transition:all 0.2s;" onmouseover="this.style.background='#111110';this.style.color='#f4f2ed'" onmouseout="this.style.background='none';this.style.color='#111110'">← 홈으로 돌아가기</a>
+</div>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-logo-col">
+      <p class="footer-logo">mediatheque</p>
+      <p class="footer-tag">영화 · 미술 · 문화에 관한 독립 비평 매거진. 서울에서 시작해 베를린으로.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="film.html">영화 보다</a></li>
+        <li><a href="art.html">미술 보다</a></li>
+        <li><a href="culture.html">문화 읽다</a></li>
+        <li><a href="essay.html">에세이 쓰다</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="series.html">연재</a></li>
+        <li><a href="archive.html">아카이브</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 mediatheque</span>
+    <span>독립 비평 매거진 / SEOUL — BERLIN</span>
+  </div>
+</footer>
+<script src="menu.js"></script>
+</body>
+</html>

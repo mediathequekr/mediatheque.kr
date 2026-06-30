@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>에세이 쓰다 — mediatheque</title>
+<meta name="description" content="에디터의 개인적 사유. 일과 삶, 그리고 좋아함에 관하여.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="에세이 쓰다 — mediatheque">
+<meta property="og:description" content="에디터의 개인적 사유. 일과 삶, 그리고 좋아함에 관하여.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80">
+<meta property="og:site_name" content="mediatheque">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="에세이 쓰다 — mediatheque">
+<meta name="twitter:description" content="에디터의 개인적 사유. 일과 삶, 그리고 좋아함에 관하여.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="mediatheque" href="feed.xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">mediatheque</a>
+  <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">MENU ☰</button>
+  <div class="nav-overlay" id="navOverlay"></div>
+  <div class="nav-panel" id="navMenu">
+    <button class="nav-close" id="navClose" aria-label="메뉴 닫기">CLOSE ✕</button>
+    <ul class="nav-links">
+      <li><a href="film.html">영화</a></li>
+      <li><a href="art.html">미술</a></li>
+      <li><a href="culture.html">문화</a></li>
+      <li><a href="essay.html" class="active">에세이</a></li>
+      <li><a href="series.html">연재</a></li>
+      <li><a href="archive.html">아카이브</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+    </ul>
+  </div>
+</nav>
+<p class="breadcrumb"><a href="index.html">mediatheque</a><span class="sep">/</span>에세이 쓰다</p>
+
+<header class="page-header">
+  <p class="ph-eyebrow">ESSAY · 3편</p>
+  <h1>에세이 <span style="color:var(--red);">쓰다</span></h1>
+  <p class="ph-desc">에디터의 개인적 사유. 일과 삶, 그리고 좋아함에 관하여.</p>
+</header>
+
+<div class="section-tabs">
+  <button class="section-tab active" data-sec="all">전체</button>
+  <button class="section-tab" data-sec="에디터 칼럼">에디터 칼럼</button>
+</div>
+
+<section class="grid" id="catGrid">
+  <a href="articles/untranslatable.html" data-sec="에디터 칼럼" class="cell span-6 ratio-land">
+    <span class="cell-cat">에세이 쓰다 / 에디터 칼럼</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">번역되지 않는 것들, 그리고 떠나기 두 달 전의 마음</h3>
+    <p class="cell-excerpt">곧 낯선 언어의 도시로 떠난다. 번역될 수 없는 것들을 생각하며.</p>
+    <p class="cell-meta">준혁 — 2025.07.05</p>
+  </a>
+  <a href="articles/career-fear.html" data-sec="에디터 칼럼" class="cell span-6 ratio-land">
+    <span class="cell-cat">에세이 쓰다 / 에디터 칼럼</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">좋아하는 것을 직업으로 삼는다는 것의 공포와 필요성</h3>
+    <p class="cell-excerpt">좋아하는 일을 업으로 삼으면 그 일을 미워하게 된다는 경고. 그럼에도 우리는 왜 그 길을 택하는가.</p>
+    <p class="cell-meta">준혁 — 2025.05.22</p>
+  </a>
+  <a href="articles/cinema-why.html" data-sec="에디터 칼럼" class="cell span-4 ratio-poster">
+    <span class="cell-cat">에세이 쓰다 / 에디터 칼럼</span>
+    <div class="poster-frame">
+      <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?w=1200&q=80" alt="" loading="lazy">
+    </div>
+    <h3 class="cell-title">나는 왜 계속 영화관에 가는가</h3>
+    <p class="cell-excerpt">집에서 모든 걸 볼 수 있는 시대에도, 나는 어둠 속 낯선 이들 곁으로 향한다. 그 이유에 대하여.</p>
+    <p class="cell-meta">준혁 — 2025.04.30</p>
+  </a>
+</section>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('.section-tab[data-sec]');
+  var cells = document.querySelectorAll('#catGrid .cell[data-sec]');
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      tabs.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      var sec = t.getAttribute('data-sec');
+      cells.forEach(function(c){
+        c.style.display = (sec==='all' || c.getAttribute('data-sec')===sec) ? '' : 'none';
+      });
+    });
+  });
+})();
+</script>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-logo-col">
+      <p class="footer-logo">mediatheque</p>
+      <p class="footer-tag">영화 · 미술 · 문화에 관한 독립 비평 매거진. 서울에서 시작해 베를린으로.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="film.html">영화 보다</a></li>
+        <li><a href="art.html">미술 보다</a></li>
+        <li><a href="culture.html">문화 읽다</a></li>
+        <li><a href="essay.html">에세이 쓰다</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="series.html">연재</a></li>
+        <li><a href="archive.html">아카이브</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 mediatheque</span>
+    <span>독립 비평 매거진 / SEOUL — BERLIN</span>
+  </div>
+</footer>
+<script src="menu.js"></script>
+</body>
+</html>
