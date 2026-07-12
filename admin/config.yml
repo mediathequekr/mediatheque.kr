@@ -1,0 +1,98 @@
+# ============================================
+# Decap CMS 설정 — mediatheque
+# 관리자 화면에서 입력받을 항목과 저장 위치를 정의합니다.
+# 배포 후 GitHub 저장소 정보에 맞게 backend 부분만 확인하면 됩니다.
+# ============================================
+
+backend:
+  name: git-gateway        # Netlify Identity로 로그인 (계정/비밀번호 방식)
+  branch: main             # 글이 저장될 GitHub 브랜치 (보통 main)
+
+# 업로드한 사진이 저장될 폴더
+media_folder: "uploads"
+# 사이트에서 사진을 불러올 때 쓰는 경로
+public_folder: "/uploads"
+
+# 한국어 인터페이스
+locale: "ko"
+
+# 관리자가 글을 게시하기 전 미리 검토할 수 있게 (초안 → 검토 → 게시)
+publish_mode: editorial_workflow
+
+collections:
+  - name: "posts"
+    label: "글"
+    label_singular: "글 한 편"
+    folder: "posts"   # 글이 저장될 폴더 (지금 우리 posts 폴더)
+    create: true                        # 새 글 작성 허용
+    slug: "{{fields.slug}}"             # 파일명 = slug 항목값
+    extension: "md"
+    format: "frontmatter"
+    summary: "{{title}}  ·  {{cat}}/{{section}}  ·  {{date}}"
+    sortable_fields: ["date", "title"]
+
+    fields:
+      - { name: "title", label: "제목", widget: "string", hint: "글 제목" }
+
+      - { name: "dek", label: "부제", widget: "string", required: false,
+          hint: "카드와 기사 상단에 표시되는 한 줄 요약" }
+
+      - name: "cat"
+        label: "카테고리"
+        widget: "select"
+        options: ["영화", "미술", "문화", "에세이"]
+        hint: "글이 속할 큰 분류"
+
+      - name: "section"
+        label: "섹션"
+        widget: "select"
+        options: ["크리티크", "작가론", "인터뷰", "영화제", "전시", "도시", "에세이", "현장", "에디터 칼럼"]
+        hint: "카테고리 안 세부 분류"
+
+      - { name: "author", label: "글쓴이", widget: "string", default: "준혁" }
+
+      - { name: "date", label: "날짜", widget: "datetime",
+          date_format: "YYYY.MM.DD", time_format: false, format: "YYYY.MM.DD" }
+
+      - { name: "read", label: "읽는 시간", widget: "string", default: "7분",
+          required: false, hint: "예: 7분" }
+
+      - name: "slug"
+        label: "주소(영문)"
+        widget: "string"
+        hint: "이 글의 인터넷 주소가 됩니다. 영문 소문자와 하이픈만. 예: claire-denis"
+        pattern: ['^[a-z0-9-]+$', '영문 소문자와 하이픈(-)만 사용하세요']
+
+      - name: "img"
+        label: "대표 이미지"
+        widget: "image"        # ← 사진 드래그&드롭 업로드
+        required: false
+        hint: "글 맨 위 큰 이미지. 파일을 끌어다 놓으면 업로드됩니다."
+
+      - name: "tags"
+        label: "태그"
+        widget: "list"
+        required: false
+        hint: "엔터로 여러 개 추가"
+
+      - name: "series"
+        label: "연재"
+        widget: "select"
+        required: false
+        options:
+          - { label: "없음", value: "" }
+          - { label: "베를린, 6개월", value: "berlin" }
+          - { label: "한국 독립영화 편지", value: "korean-indie" }
+        default: ""
+        hint: "연재에 속하면 선택"
+
+      - name: "trending"
+        label: "홈에 주목 표시"
+        widget: "boolean"
+        default: false
+        hint: "켜면 홈 'NOW READING'에 노출"
+
+      - name: "body"
+        label: "본문"
+        widget: "markdown"     # ← 워드 비슷한 편집기 + 사진 삽입
+        hint: "본문을 작성하세요. 사진은 편집기 안에서 바로 삽입할 수 있습니다."
